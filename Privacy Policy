@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy - Silent Guardian</title>
+  <style>body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 20px; }</style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p><strong>Last updated: February 2026</strong></p>
+
+  <p>Silent Guardian is committed to protecting your privacy. This extension operates with complete respect for your data.</p>
+
+  <h2>What we collect</h2>
+  <p><strong>Nothing.</strong> We do not collect, store, or transmit any personal data, browsing history, or usage statistics.</p>
+
+  <h2>How it works</h2>
+  <p>All operations (cookie cleaning, vendor opt-out, whitelist/blacklist) happen <strong>locally</strong> in your browser. No data ever leaves your device.</p>
+
+  <h2>Permissions</h2>
+  <p>The extension requires permissions only to access and manage cookies on the websites you visit — this is necessary for its core functionality.</p>
+
+  <h2>Donations</h2>
+  <p>Donations are completely optional and processed through Ko-fi. We do not receive any personal information from donors other than what Ko-fi provides (which is minimal).</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions, feel free to reach out via the Ko-fi page.</p>
+
+  <p style="margin-top:50px; color:#666;">
+    Silent Guardian — Built with respect for your privacy.
+  </p>
+
+</body>
+</html>
